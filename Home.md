@@ -1,6 +1,8 @@
 # Waypoint workshop: IBM Bob developer day
 
-Instructions for Wednesday 18 November 2026. Your group works with IBM Bob on Waypoint, a small taxi-booking application. Your facilitator tells you which track you start with.
+Instructions for Wednesday 18 November 2026. Your group works with IBM Bob on Waypoint, a small taxi-booking application. Your facilitator gives you your **group number** and tells you which track you start with.
+
+Not set up yet? Do [Setup and troubleshooting](Setup-and-troubleshooting) first.
 
 | Group | Morning | Afternoon |
 |---|---|---|
@@ -16,42 +18,58 @@ Instructions for Wednesday 18 November 2026. Your group works with IBM Bob on Wa
 | [C](Track-C) | Review, then a GIS feature | 7 → 9 |
 | [D](Track-D) | Several agents | 8 |
 
-Finished early? See the [Backlog](Backlog). Problems with your laptop? See [Setup and troubleshooting](Setup-and-troubleshooting).
+Finished early? See the [Backlog](Backlog).
+
+## Working in Bob: the basics
+
+- **Open the project:** in Bob, **File → Open Folder…** and choose your `waypoint-taxi-workshop` folder.
+- **Terminal:** **Terminal → New Terminal** opens a terminal already in the repository folder. Run all commands on this page there. On Windows, choose **Git Bash** or **WSL** as the terminal type, not PowerShell.
+- **New chat:** the **New chat** button at the top of the Bob chat panel starts a fresh task.
+- **Modes:** the mode selector is left of the chat input (Agent, Plan, Ask, plus the project's Architect, Backend developer, GIS specialist, Test engineer and Reviewer). Press ⌘ + . (Mac) or Ctrl + . (Windows) to cycle through them. Bob may also switch modes itself or suggest a switch.
+- **Approvals:** when Bob wants to run a command, it shows a card. **Approve** runs it once; **Approve for task** allows that command for the rest of the task. Read the command before you approve it. The **Permissions** button next to the mode selector sets what Bob may do without asking, for the current task only.
 
 ## How every task works
 
-1. **Start clean.** In the repository folder, in a bash shell (Git Bash or WSL on Windows):
+1. **Start clean.** In the terminal:
    ```bash
    git switch -c group-<n>-task-<#> main
    ./scripts/reset.sh --yes
    ```
-   Replace `<n>` with your group number and `<#>` with the task number, for example `group-2-task-6`. The reset deletes the demo data and restarts the app, so each task starts from the same state.
-2. **Start a new Bob task.** Open the repository folder in Bob and start a fresh task. Don't continue the previous task's chat.
-3. **Paste the prompt as it is.** Copy it from the track page. You decide everything else: which mode, what to ask next, in what order. The goal is that Bob does the work, not that you write the code.
+   Replace `<n>` with your group number and `<#>` with the task number, for example `group-2-task-6`. The reset deletes the demo data and restarts the app, so each task starts from the same state. It takes a few minutes.
+2. **Start a new Bob task.** Click **New chat**. Don't continue the previous task's chat.
+3. **Paste the prompt as it is.** Copy it from the track page (the copy icon at the top right of the box). You decide everything else: which mode, what to answer when Bob asks, in what order. The goal is that Bob does the work, not that you write the code.
 4. **Check the result.** Run all tests, plus the check on the track page:
    ```bash
    ./scripts/test.sh all
    ```
+   The first run downloads packages and can take several minutes.
 5. **Hand in.** Commit your work to the branch, even if it is unfinished:
    ```bash
    git add -A
    git commit -m "Task <#>: <short summary>"
    ```
-   Then export the Bob chat to a file named `group-<n>-task-<#>`. Save it **outside** the repository folder, so Bob doesn't read it in your next task. Fill in the evaluation form your facilitator gives you.
+   If git says **"nothing to commit"**, that is fine: tasks 1, 5 and 7 change no files, and in task 6 Bob commits itself.
+
+   Then export the Bob chat, using Bob's export option for the current task, and save it as `group-<n>-task-<#>` in a folder **outside** the repository, so Bob doesn't read it in your next task. For example, create the folder once:
+   ```bash
+   mkdir -p ~/waypoint-exports
+   ```
+   If you can't find the export option, tell your facilitator before you start the next task.
 
 Please **don't push** branches or open pull requests.
 
 ## At the end of the day
 
-Your facilitator collects the chat exports and evaluation forms. If asked for your branches, create one file with all of them:
+Your facilitator collects the chat exports. If asked for your branches, create one file with all of them:
 
 ```bash
-git bundle create group-<n>.bundle --branches='group-*'
+git bundle create ~/waypoint-exports/group-<n>.bundle --branches='group-*'
 ```
 
 ## Useful to know
 
 - **The app** runs at <http://localhost:8080>.
-- **Demo users:** `employee`, `employee-north`, `manager`, `manager-north`, `dispatcher`, `gisadmin`, `admin`. The password is `DEMO_PASSWORD` in your local `.env` file. Don't paste it into Bob.
+- **Demo users:** `employee`, `employee-north`, `manager`, `manager-north`, `dispatcher`, `gisadmin`, `admin`. The password for all of them is `TaxiDemo!2026`.
+- **Restarting a task:** if `git switch -c` says the branch already exists, go back to it with `git switch group-<n>-task-<#>`.
 - **Duplicate trips after a restart:** if you restart the app (`./scripts/up.sh`) within about 5 minutes of approving a trip, that trip may appear twice on the dispatcher's map. It is a known effect, not something you broke. Your facilitator will explain why.
 - **Time per task:** target times are on each track page. If a task runs much longer, stop, write down where Bob got stuck, and move on.
