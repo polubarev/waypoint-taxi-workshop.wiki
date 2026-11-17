@@ -26,6 +26,8 @@ On the employee's booking screen the location is correct.
 - Rebuild with `./scripts/up.sh` and repeat the repro: the trip appears in Tel Aviv.
 - Trips approved before the fix also appear in the right place now.
 
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
+
 ---
 
 ## Task 6 · Trip shown twice
@@ -53,6 +55,8 @@ On the employee's booking screen the location is correct.
 - `git log` shows the failing test committed before the fix.
 - Repeat the repro: the booking appears once.
 
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
+
 ---
 
 ## Task 5 · Rename GeoPoint.Lat / Lng: impact and plan
@@ -71,6 +75,8 @@ On the employee's booking screen the location is correct.
 **How to check:**
 - `git status` shows nothing: no file changed.
 - Your facilitator compares the plan with the answer key.
+
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
 
 ---
 

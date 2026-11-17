@@ -35,6 +35,8 @@ The three dots matter: with two dots you also see changes made on `main` since t
 - `git status` shows nothing: no file changed.
 - Your facilitator compares the findings with the answer key.
 
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
+
 ---
 
 ## Task 9 · Maximum trip length per zone
@@ -53,6 +55,8 @@ The three dots matter: with two dots you also see changes made on `main` since t
 - As `gisadmin`, set a 10 km limit on the Tel Aviv service area.
 - As `employee`, "Tel Aviv · Office" → "Tel Aviv · Client" (about 5 km) goes through.
 - A trip from the zone's south-west corner to its north-east corner (about 15 km) is blocked, with a message that states the 10 km limit.
+
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
 
 ---
 

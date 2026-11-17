@@ -22,6 +22,8 @@ Two tasks, about 65–75 minutes in total. Start each task as described on [Home
 - No file changed: `git status` shows nothing.
 - Your facilitator compares the explanation and diagram with the answer key.
 
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
+
 ---
 
 ## Task 2 · Fare estimate
@@ -43,6 +45,8 @@ Two tasks, about 65–75 minutes in total. Start each task as described on [Home
 - As `employee`, pick a trip inside that zone: the fare includes the surcharge.
 - A trip in another zone shows a fare without it.
 - After submitting, the booking still has its estimated fare.
+
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
 
 ---
 

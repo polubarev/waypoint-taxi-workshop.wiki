@@ -44,32 +44,26 @@ Finished early? See the [Backlog](Backlog).
    ./scripts/test.sh api    # API flow tests against the running app
    ```
    `all` does not include the `api` and `browser` tests. Run `api` for every task that changes code; the track page says if a task needs more, for example `browser`. The first run downloads packages and can take several minutes.
-5. **Hand in.** Commit your work to the branch, even if it is unfinished:
+5. **Finish the task.** Commit your work to the local branch, even if it is unfinished:
    ```bash
    git add -A
    git commit -m "Task <#>: <short summary>"
    ```
    If git says **"nothing to commit"**, that is fine: tasks 1, 5 and 7 change no files. In task 6 the commits matter: Bob doesn't commit unless you ask, so ask it (or commit yourself) as the task says. Don't `git add -A` everything into one commit afterwards.
 
-   Then export the Bob chat. In the task list on the right of the Bob panel, point at the task and click its **⋮** menu, then choose **Export**, then **Markdown (.md)** (the other option is JSON; use Markdown). Save the file as `group-<n>-task-<#>.md` in a folder **outside** the repository, so Bob doesn't read it in your next task. Bob's save dialog may open in the repository folder: change the folder before you save. For example, create the folder once:
+   Then export the Bob chat. In the task list on the right of the Bob panel, point at the task and click its **⋮** menu, then choose **Export**, then **Markdown (.md)** (the other option is JSON; use Markdown). Save the file as `group-<n>-<name>-task-<#>.md` (for example, `group-2-alex-task-6.md`) in a folder **outside** the repository, so Bob doesn't read it in your next task. Bob's save dialog may open in the repository folder: change the folder before you save. For example, create the folder once:
    ```bash
    mkdir -p ~/waypoint-exports
    ```
    If you can't find the export option, tell your facilitator before you start the next task.
 
-   Finally, fill in the **[task evaluation form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform)**, once for every task.
+   Then fill in the **[per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform)** and upload the chat export in the upload question at the end. Submit one report and one chat export after each task, before starting the next one. Sagi’s team will review the exports.
 
-Please **don't push** branches or open pull requests.
+Keep branches local. Do not push them, open pull requests, or create Git bundles.
 
 ## At the end of the day
 
 Fill in the **[end-of-day evaluation form](https://docs.google.com/forms/d/e/1FAIpQLSeQGsorrFSzVRpbvE-kxdWOKIO40sqbvObIDoa6ZysohbwABg/viewform)**.
-
-Your facilitator collects the chat exports. If asked for your branches, create one file with all of them:
-
-```bash
-git bundle create ~/waypoint-exports/group-<n>.bundle --branches='group-*'
-```
 
 ## Useful to know
 

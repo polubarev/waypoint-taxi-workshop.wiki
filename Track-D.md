@@ -29,6 +29,8 @@ The repository already defines specialist Bob modes: Architect, Backend develope
 - After a page refresh "Home" is still there.
 - Sign in as `employee-north`: they don't see "Home".
 
+**After this task:** Export the Bob chat and upload it in the [per-task run report form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform). Name it `group-<n>-<name>-task-<#>.md` and save it outside the repository. See [export and upload steps](Home#how-every-task-works).
+
 ---
 
 ## Recommended prompts
