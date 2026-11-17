@@ -26,9 +26,6 @@ Optional short tasks that try Bob features the tracks don't cover. Pick any. As 
 **C1 · Missing tests** (after F6). Add the missing unit tests for booking status transitions.
 Check: the new tests pass, and no production code changed.
 
-**C2 · Accessibility.** Improve accessibility of the sign-in screen and the side navigation: labels, focus order, visible focus, screen-reader names. All tests stay green.
-Check: tab through the screen; `./scripts/test.sh browser` passes.
-
 **C3 · Filter and sort.** In **My bookings**, the employee can filter by status and sort by date.
 Check: it works in the app; `./scripts/test.sh web` passes.
 
