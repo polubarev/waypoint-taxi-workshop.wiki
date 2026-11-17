@@ -43,3 +43,12 @@ Two tasks, about 65–75 minutes in total. Start each task as described on [Home
 - As `employee`, pick a trip inside that zone: the fare includes the surcharge.
 - A trip in another zone shows a fare without it.
 - After submitting, the booking still has its estimated fare.
+
+---
+
+## Recommended prompts
+
+**Only when your facilitator says so.** If your group is stuck, your facilitator may point you to the recommended prompt for your task:
+
+- [Task 1](Recommended-prompts#task-1)
+- [Task 2](Recommended-prompts#task-2)

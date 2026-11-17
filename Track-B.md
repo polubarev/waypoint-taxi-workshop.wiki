@@ -71,3 +71,13 @@ On the employee's booking screen the location is correct.
 **How to check:**
 - `git status` shows nothing: no file changed.
 - Your facilitator compares the plan with the answer key.
+
+---
+
+## Recommended prompts
+
+**Only when your facilitator says so.** If your group is stuck, your facilitator may point you to the recommended prompt for your task:
+
+- [Task 4](Recommended-prompts#task-4)
+- [Task 6](Recommended-prompts#task-6)
+- [Task 5](Recommended-prompts#task-5)

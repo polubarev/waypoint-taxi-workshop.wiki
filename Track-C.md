@@ -53,3 +53,12 @@ The three dots matter: with two dots you also see changes made on `main` since t
 - As `gisadmin`, set a 10 km limit on the Tel Aviv service area.
 - As `employee`, "Tel Aviv · Office" → "Tel Aviv · Client" (about 5 km) goes through.
 - A trip from the zone's south-west corner to its north-east corner (about 15 km) is blocked, with a message that states the 10 km limit.
+
+---
+
+## Recommended prompts
+
+**Only when your facilitator says so.** If your group is stuck, your facilitator may point you to the recommended prompt for your task:
+
+- [Task 7](Recommended-prompts#task-7)
+- [Task 9](Recommended-prompts#task-9)

@@ -28,3 +28,11 @@ The repository already defines specialist Bob modes: Architect, Backend develope
 - As `employee`, save "Home" and book a trip from it.
 - After a page refresh "Home" is still there.
 - Sign in as `employee-north`: they don't see "Home".
+
+---
+
+## Recommended prompts
+
+**Only when your facilitator says so.** If your group is stuck, your facilitator may point you to the recommended prompt for your task:
+
+- [Task 8](Recommended-prompts#task-8)
