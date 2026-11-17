@@ -51,7 +51,7 @@ Finished early? See the [Backlog](Backlog).
    ```
    If git says **"nothing to commit"**, that is fine: tasks 1, 5 and 7 change no files. In task 6 the commits matter: Bob doesn't commit unless you ask, so ask it (or commit yourself) as the task says. Don't `git add -A` everything into one commit afterwards.
 
-   Then export the Bob chat. In the task list on the right of the Bob panel, point at the task and click its **⋮** menu, then choose **Export** and a format from the submenu. Save the file as `group-<n>-task-<#>` in a folder **outside** the repository, so Bob doesn't read it in your next task. Bob's save dialog may open in the repository folder: change the folder before you save. For example, create the folder once:
+   Then export the Bob chat. In the task list on the right of the Bob panel, point at the task and click its **⋮** menu, then choose **Export**, then **Markdown (.md)** (the other option is JSON; use Markdown). Save the file as `group-<n>-task-<#>.md` in a folder **outside** the repository, so Bob doesn't read it in your next task. Bob's save dialog may open in the repository folder: change the folder before you save. For example, create the folder once:
    ```bash
    mkdir -p ~/waypoint-exports
    ```
