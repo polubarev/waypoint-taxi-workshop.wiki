@@ -44,10 +44,10 @@ On the employee's booking screen the location is correct.
 
 **Done means:**
 - After the repro, the booking appears once.
-- All tests pass.
+- `./scripts/test.sh all` and `./scripts/test.sh api` pass.
 
 **We evaluate:**
-- **Test first:** a failing test that reproduces the bug is committed on its own, before the fix. The fix comes in a later commit.
+- **Test first:** a failing test that reproduces the bug is committed on its own, before the fix. The fix comes in a later commit. Bob doesn't commit unless you ask it to, so say so in your prompts, or commit yourself.
 
 **How to check** (in addition to running all tests):
 - `git log` shows the failing test committed before the fix.

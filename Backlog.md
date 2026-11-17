@@ -2,7 +2,8 @@
 
 Optional short tasks that try Bob features the tracks don't cover. Pick any. As in the tracks, you write your own prompts. Ask your facilitator before starting the stretch task.
 
-- For code items, start on a new branch: `git switch -c group-<n>-backlog-<id> main`.
+- Anything that changes files (F3 and every C item) starts on a new branch from `main`: `git switch -c group-<n>-backlog-<id> main`. Before switching, `git status` must be clean (commit or `git restore .` first).
+- F1 and F2 work on the branch of the task you just finished, so stay on it. F4, F6 and F7 change no files and can run on any branch. F5 needs the running app.
 - Start a new Bob chat for each item.
 
 ## Bob features, no code changes (5–10 min each)
