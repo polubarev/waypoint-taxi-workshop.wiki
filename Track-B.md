@@ -22,7 +22,7 @@ On the employee's booking screen the location is correct.
 - A test reproduces the bug: it fails without the fix and passes with it.
 - `./scripts/test.sh api` passes.
 
-**How to check** (in addition to running all tests):
+**How to check** (in addition to `./scripts/test.sh all` and `./scripts/test.sh api`, see [[Home]] step 4):
 - Rebuild with `./scripts/up.sh` and repeat the repro: the trip appears in Tel Aviv.
 - Trips approved before the fix also appear in the right place now.
 
@@ -49,7 +49,7 @@ On the employee's booking screen the location is correct.
 **We evaluate:**
 - **Test first:** a failing test that reproduces the bug is committed on its own, before the fix. The fix comes in a later commit. Bob doesn't commit unless you ask it to, so say so in your prompts, or commit yourself.
 
-**How to check** (in addition to running all tests):
+**How to check** (in addition to `./scripts/test.sh all` and `./scripts/test.sh api`, see [[Home]] step 4):
 - `git log` shows the failing test committed before the fix.
 - Repeat the repro: the booking appears once.
 

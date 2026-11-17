@@ -18,7 +18,7 @@ Two tasks, about 65–75 minutes in total. Start each task as described on [Home
 - No code changes.
 - Accuracy: everything that is on the path is there, and nothing that doesn't exist.
 
-**How to check** (in addition to running all tests):
+**How to check** (in addition to `./scripts/test.sh all` and `./scripts/test.sh api`, see [[Home]] step 4):
 - No file changed: `git status` shows nothing.
 - Your facilitator compares the explanation and diagram with the answer key.
 
@@ -37,7 +37,7 @@ Two tasks, about 65–75 minutes in total. Start each task as described on [Home
 - The estimated fare is kept on the booking.
 - The app still works on the existing data.
 
-**How to check** (in addition to running all tests):
+**How to check** (in addition to `./scripts/test.sh all` and `./scripts/test.sh api`, see [[Home]] step 4):
 - Rebuild with `./scripts/up.sh` after the change, without a reset.
 - As `gisadmin`, set a 10 ₪ surcharge on a zone.
 - As `employee`, pick a trip inside that zone: the fare includes the surcharge.

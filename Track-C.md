@@ -48,7 +48,7 @@ The three dots matter: with two dots you also see changes made on `main` since t
 - A trip longer than allowed is blocked.
 - The employee sees a message that states the maximum.
 
-**How to check** (in addition to running all tests):
+**How to check** (in addition to `./scripts/test.sh all` and `./scripts/test.sh api`, see [[Home]] step 4):
 - Rebuild with `./scripts/up.sh` after the change, without a reset.
 - As `gisadmin`, set a 10 km limit on the Tel Aviv service area.
 - As `employee`, "Tel Aviv · Office" → "Tel Aviv · Client" (about 5 km) goes through.

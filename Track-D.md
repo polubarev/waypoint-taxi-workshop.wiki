@@ -16,14 +16,14 @@ The repository already defines specialist Bob modes: Architect, Backend develope
 - An employee can save a place, see it after a page refresh, and book a trip from it.
 - Other employees don't see it.
 - A browser test saves a place by clicking the map.
-- All tests pass.
+- `./scripts/test.sh all`, `./scripts/test.sh api` and `./scripts/test.sh browser` pass. A green `all` alone is not enough: it skips the API and browser tests.
 
 **We evaluate:**
 - **Several agents:** the work is done in Bob by several agents in different roles, for example architect, developer, GIS specialist, tester and reviewer. You decide how to set them up and split the work.
 - **Hand-off notes:** a short note at every change of role.
 - **Review loop:** the reviewer's findings go back to the right role, the ones worth fixing are fixed, and a second review follows.
 
-**How to check** (in addition to running all tests):
+**How to check** (in addition to `./scripts/test.sh all`, `api` and `browser`, see [[Home]] step 4):
 - In the chat: see who did what, how work passed between roles, and that the reviewer's findings were fixed.
 - As `employee`, save "Home" and book a trip from it.
 - After a page refresh "Home" is still there.
