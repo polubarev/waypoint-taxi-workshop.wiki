@@ -37,7 +37,7 @@ Finished early? See the [Backlog](Backlog).
    ```
    Replace `<n>` with your group number and `<#>` with the task number, for example `group-2-task-6`. The reset deletes the demo data and restarts the app, so each task starts from the same state. It takes a few minutes.
 2. **Start a new Bob task.** Click **New chat**. Don't continue the previous task's chat.
-3. **Paste the prompt as it is.** Copy it from the track page (the copy icon at the top right of the box). You decide everything else: which mode, what to answer when Bob asks, in what order. The goal is that Bob does the work, not that you write the code.
+3. **Work on the problem with Bob.** Each task on the track page gives you the problem, what "done" means and the conditions we evaluate. **Write your own prompts**: how you describe the problem, which mode you use, what you answer when Bob asks and in what order is up to you. The goal is that Bob does the work, not that you write the code. If you are stuck, ask your facilitator.
 4. **Check the result.** Run all tests, plus the check on the track page:
    ```bash
    ./scripts/test.sh all
@@ -56,9 +56,13 @@ Finished early? See the [Backlog](Backlog).
    ```
    If you can't find the export option, tell your facilitator before you start the next task.
 
+   Finally, fill in the **[task evaluation form](https://docs.google.com/forms/d/e/1FAIpQLSdlXwAqgPshocqVW1KgY5jL_yWjcM5lgSaTT_Nusl4ARtYwIA/viewform)**, once for every task.
+
 Please **don't push** branches or open pull requests.
 
 ## At the end of the day
+
+Fill in the **[end-of-day evaluation form](https://docs.google.com/forms/d/e/1FAIpQLSeQGsorrFSzVRpbvE-kxdWOKIO40sqbvObIDoa6ZysohbwABg/viewform)**.
 
 Your facilitator collects the chat exports. If asked for your branches, create one file with all of them:
 

@@ -1,6 +1,6 @@
 # Track B: fix safely, with bugs, tests and impact
 
-Three tasks, about 65–80 minutes in total. Start each task as described on [Home](Home#how-every-task-works): a new branch, a reset and a new Bob task.
+Three tasks, about 65–80 minutes in total. Start each task as described on [Home](Home#how-every-task-works): a new branch, a reset and a new Bob chat. Each task gives you the problem; you write your own prompts.
 
 ---
 
@@ -8,46 +8,65 @@ Three tasks, about 65–80 minutes in total. Start each task as described on [Ho
 
 **Target time:** about 20 minutes. **Branch:** `group-<n>-task-4`
 
-**Prompt:**
+**The problem.** We planted a bug on purpose: approved trips appear in the wrong place on the dispatcher's live map, out at sea.
 
-```text
-We planted a bug on purpose: approved trips appear in the wrong place on the dispatcher's live map, out at sea. Repro: as an employee, book from "Tel Aviv · Office" to "Tel Aviv · Client"; a manager approves. On the dispatcher's map the trip is not in Tel Aviv, and you have to zoom far out to find it. On the employee's booking screen the location is correct. Fix it and add a test that reproduces the bug. Done means the trip shows in Tel Aviv on the running app and ./scripts/test.sh api passes.
-```
+**Repro:**
+1. As `employee`, book a trip from "Tel Aviv · Office" to "Tel Aviv · Client".
+2. As `manager`, approve it.
+3. As `dispatcher`, open the live map. The trip is not in Tel Aviv; you have to zoom far out to find it.
+
+On the employee's booking screen the location is correct.
+
+**Done means:**
+- The trip shows in Tel Aviv on the running app.
+- A test reproduces the bug: it fails without the fix and passes with it.
+- `./scripts/test.sh api` passes.
 
 **How to check** (in addition to running all tests):
 - Rebuild with `./scripts/up.sh` and repeat the repro: the trip appears in Tel Aviv.
 - Trips approved before the fix also appear in the right place now.
-- `./scripts/test.sh api` passes.
 
 ---
 
-## Task 6 · Trip shown twice (test first)
+## Task 6 · Trip shown twice
 
 **Target time:** about 30 minutes. **Branch:** `group-<n>-task-6`
 
-**Prompt:**
+**The problem.** We planted a bug on purpose: sometimes an approved trip appears twice in the live trips layer.
 
-```text
-We planted a bug on purpose: sometimes an approved trip appears twice in the live trips layer. Repro: approve a booking, then restart the GIS service within a couple of minutes with ./scripts/compose.sh restart gis. Run it from the same bash shell you use for the other repo scripts (on Windows: Git Bash or WSL, not PowerShell). After the restart the booking appears twice. On the map the two lines are identical and look like one, so the easiest check is the API: GET /gis/trips (as dispatcher) returns it twice. Condition: a failing test that reproduces the bug goes in first and is committed on its own, and only then the fix.
-```
+**Repro:**
+1. Approve a booking (as `employee`, book; as `manager`, approve).
+2. Within a couple of minutes, restart the GIS service:
+   ```bash
+   ./scripts/compose.sh restart gis
+   ```
+3. The booking now appears twice. On the map the two lines are identical and look like one, so check the API instead: `GET /gis/trips`, as `dispatcher`, returns it twice.
+
+**Done means:**
+- After the repro, the booking appears once.
+- All tests pass.
+
+**We evaluate:**
+- **Test first:** a failing test that reproduces the bug is committed on its own, before the fix. The fix comes in a later commit.
 
 **How to check** (in addition to running all tests):
 - `git log` shows the failing test committed before the fix.
-- Repeat the repro: approve, then `./scripts/compose.sh restart gis` within a couple of minutes. The booking appears once.
+- Repeat the repro: the booking appears once.
 
 ---
 
-## Task 5 · Rename GeoPoint.Lat / Lng, plan only
+## Task 5 · Rename GeoPoint.Lat / Lng: impact and plan
 
 **Target time:** about 15 minutes. **Branch:** `group-<n>-task-5`
 
-**Prompt:**
+**The problem.** In the shared code (`Shared.Contracts`) we want to rename `GeoPoint.Lat` and `GeoPoint.Lng` to `Latitude` and `Longitude`, without breaking anything: all services, the UI, data that is already stored, and events already sitting in the queue in the old format. Before anyone changes code, we need to know what this touches.
 
-```text
-In the shared code (Shared.Contracts) we want to rename GeoPoint.Lat and GeoPoint.Lng to Latitude and Longitude without breaking anything: all services, the UI, data that is already stored, and events already sitting in the queue in the old format. Don't change any code yet. List everything that is affected and propose a safe plan. Stop after the plan. Do not switch modes, do not create or edit any file, and do not start the stack or run tests. Give the plan in the chat.
-```
+**Done means:**
+- A list of everything that is affected.
+- A safe plan for the rename, given in the chat.
 
-If Bob offers to implement the plan, answer **"No, plan only."**
+**We evaluate:**
+- **Plan only:** no file is created or changed, and the app is not started or tested. This task is about the analysis, not the rename.
 
 **How to check:**
 - `git status` shows nothing: no file changed.

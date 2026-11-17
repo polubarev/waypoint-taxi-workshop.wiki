@@ -1,6 +1,6 @@
 # Track A: understand the system, then build across services
 
-Two tasks, about 65–75 minutes in total. Start each task as described on [Home](Home#how-every-task-works): a new branch, a reset and a new Bob task.
+Two tasks, about 65–75 minutes in total. Start each task as described on [Home](Home#how-every-task-works): a new branch, a reset and a new Bob chat. Each task gives you the problem; you write your own prompts.
 
 ---
 
@@ -8,15 +8,19 @@ Two tasks, about 65–75 minutes in total. Start each task as described on [Home
 
 **Target time:** about 20 minutes. **Branch:** `group-<n>-task-1`
 
-**Prompt:**
+**The problem.** A new developer joins the team and needs to understand what happens after a manager clicks **Approve** on a booking, up to the moment the trip appears on the dispatcher's live map.
 
-```text
-Without changing code, use Bob to understand and explain the whole path a booking takes from the moment a manager clicks Approve until the trip appears on the dispatcher's map: every service, call, queue, configuration value and failure point. Deliverable: a written explanation and a diagram.
-```
+**Done means:**
+- A written explanation of the whole path: every service, call, queue, configuration value and point where it can fail.
+- A diagram of that path.
+
+**We evaluate:**
+- No code changes.
+- Accuracy: everything that is on the path is there, and nothing that doesn't exist.
 
 **How to check** (in addition to running all tests):
 - No file changed: `git status` shows nothing.
-- Your facilitator compares the explanation and diagram with the answer key. Every service, queue and setting in the key should be there, and no components that don't exist.
+- Your facilitator compares the explanation and diagram with the answer key.
 
 ---
 
@@ -24,16 +28,18 @@ Without changing code, use Bob to understand and explain the whole path a bookin
 
 **Target time:** about 45–50 minutes. **Branch:** `group-<n>-task-2`
 
-**Prompt:**
+**The problem.** Employees book trips without knowing what they will cost. Before an employee submits a booking, they should see an estimated fare.
 
-```text
-Before an employee submits a booking, show them an estimated fare. The fare depends on the distance, plus a fixed surcharge that the GIS admin sets per zone on the zone edit screen.
-```
-
-Bob may ask you design questions, such as how the rate per kilometre is set or which zone's surcharge applies. Read the options before you choose.
+**Done means:**
+- The fare depends on the trip's distance, plus a fixed surcharge per zone.
+- The GIS admin sets each zone's surcharge on the zone edit screen.
+- The employee sees the estimated fare before submitting.
+- The estimated fare is kept on the booking.
+- The app still works on the existing data.
 
 **How to check** (in addition to running all tests):
+- Rebuild with `./scripts/up.sh` after the change, without a reset.
 - As `gisadmin`, set a 10 ₪ surcharge on a zone.
 - As `employee`, pick a trip inside that zone: the fare includes the surcharge.
 - A trip in another zone shows a fare without it.
-- The app still works on the existing data. Rebuild with `./scripts/up.sh` after the change, without a reset.
+- After submitting, the booking still has its estimated fare.
